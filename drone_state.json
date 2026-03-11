@@ -1,0 +1,10 @@
+{
+    "drone_id": "DRN001",
+    "brand": "SkyTech",
+    "battery_level": 85,
+    "internal_temperature": 25.0,
+    "sensors": [
+        "Lidar",
+        "GPS"
+    ]
+}
